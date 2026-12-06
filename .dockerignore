@@ -1,0 +1,29 @@
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+__pycache__/
+*.pyc
+
+# Git
+.git/
+.gitignore
+
+# Data and models (large, not needed in container)
+data/
+models/
+
+# Notebooks and reports
+notebooks/
+reports/
+docs/
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

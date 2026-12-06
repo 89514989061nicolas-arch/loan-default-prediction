@@ -246,3 +246,44 @@ http://localhost:8501
 ## Важное ограничение
 
 Модель является инструментом поддержки решения, а не полной заменой кредитного андеррайтинга. Финальное решение должно учитывать регуляторные требования, бизнес-правила, данные бюро кредитных историй и дополнительные проверки клиента.
+
+## API
+
+The project includes a FastAPI service for credit risk scoring.
+
+### Run the API
+
+```bash
+uvicorn app.api:app --reload
+```
+
+### Swagger UI
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+### Endpoints
+
+- `GET /` — API information
+- `GET /health` — health check
+- `POST /predict` — predict default probability
+
+
+## Tests
+
+Run tests with:
+
+```bash
+pytest -v
+```
+
+## CI/CD
+
+GitHub Actions automatically runs tests on every push and pull request to the `main` branch.
+
+Workflow file:
+
+```text
+.github/workflows/tests.yml
+```
